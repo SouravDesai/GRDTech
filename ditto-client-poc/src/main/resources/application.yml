@@ -1,0 +1,14 @@
+ditto:
+  websocket-uri: "ws://localhost:8080/ws/2"
+  username: "ditto"
+  password: "ditto"
+  namespace: "org.eclipse.ditto"
+  # Connection timeout in seconds (default: 30)
+  connection-timeout-seconds: 30
+  # If true, application will fail to start if Ditto connection fails (default: false)
+  fail-on-startup: true
+  # HTTP API base URI for DevOps/Connections API
+  http-api-uri: "http://localhost:8080"
+  # DevOps credentials (for Connections API - requires devops role)
+  devops-username: "devops"
+  devops-password: "foobar"

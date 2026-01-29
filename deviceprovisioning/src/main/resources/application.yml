@@ -1,0 +1,19 @@
+spring:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/DeviceProvisioning_DB}
+
+server:
+  port: ${SERVER_PORT:8082}
+
+# ===============================
+# Ditto Client Configuration
+# ===============================
+ditto-client-poc:
+  base-url: http://localhost:8182
+
+# ===============================
+# Feature Service Configuration
+# ===============================
+feature:
+  service:
+    base-url: http://localhost:8084
